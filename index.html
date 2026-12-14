@@ -1,197 +1,73 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1220">
-<meta name="description" content="وان ارز | ONE ARZ — اطلاعات بازار ارز و ابزار تبدیل آزمایشی">
-<title>وان ارز | ONE ARZ</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<meta name="description" content="وان‌ارز؛ تجربه‌ای شفاف و حرفه‌ای برای مشاهده بازار ارز و ابزارهای تبدیل.">
+<title>وان‌ارز | ONE ARZ</title>
 <style>
-:root{--bg:#0b1220;--panel:#111c2f;--panel2:#172943;--line:#293b55;--text:#f2f6fc;--muted:#9eafc5;--gold:#e7b85c;--green:#45c99c}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,#1b3150 0,transparent 32%),var(--bg);color:var(--text);font:16px/1.8 Tahoma,Arial,sans-serif}
-a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 22px}
-header{position:sticky;top:0;z-index:5;background:#0b1220eF;border-bottom:1px solid #ffffff18;backdrop-filter:blur(14px)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-size:20px;font-weight:800}.logo{width:43px;height:43px;border-radius:14px;background:linear-gradient(145deg,#f5d995,#c08b36);display:grid;place-items:center;color:#142033;font-size:22px}
-nav{display:flex;gap:24px;color:var(--muted);font-size:14px}nav a:hover{color:var(--gold)}.btn{display:inline-block;border:1px solid var(--line);border-radius:12px;padding:10px 16px;background:var(--panel);color:var(--text);font:inherit;font-size:13px;cursor:pointer}.gold{background:linear-gradient(135deg,#f2d38e,#d6a447);border:0;color:#172033;font-weight:800}
-.hero{padding:76px 0 58px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}.tag,.badge{display:inline-block;border:1px solid #e7b85c55;border-radius:30px;padding:4px 12px;color:var(--gold);font-size:12px;background:#e7b85c0c}
-h1{font-size:clamp(36px,5vw,58px);line-height:1.35;margin:18px 0}h1 span{color:var(--gold)}.lead{color:var(--muted);max-width:620px}.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:24px}.smallnote{color:#d9bf85;font-size:12px;margin-top:18px}
-.panel,.card{background:linear-gradient(145deg,var(--panel2),#101a2a);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 18px 55px #0003}.paneltop{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.big{font-size:34px;font-weight:800;margin:20px 0 0;direction:ltr;text-align:right}.muted{color:var(--muted);font-size:13px}.chart{height:100px;margin:20px 0 8px}.chart svg{width:100%;height:100%}.chart path{fill:none;stroke:var(--gold);stroke-width:3;stroke-linecap:round}
-section{padding:36px 0 50px}.heading{display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:18px}h2{font-size:26px;margin:0}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.coin{font-weight:700}.price{font-size:21px;font-weight:800;direction:ltr;text-align:right;margin-top:12px}.sub{color:var(--green);font-size:12px}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-label{display:block;color:var(--muted);font-size:13px;margin:14px 0 6px}input,select{width:100%;background:#0b1525;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:13px;font:inherit}input:focus,select:focus{outline:1px solid var(--gold)}.result{font-size:23px;font-weight:800;color:var(--gold);margin-top:16px;direction:ltr;text-align:right}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.feature h3{margin:5px 0}.feature p{color:var(--muted);font-size:13px;margin:0}
-footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:46px}.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.wrap{padding:0 15px}.nav{height:66px}.hero{padding-top:34px}.grid,.two,.features{grid-template-columns:1fr}.heading{align-items:start;flex-direction:column}}
-
-/* ONE ARZ premium visual refresh */
-:root{--bg:#07101d;--panel:#101d30;--panel2:#14243b;--line:#2a405d;--text:#f7f9fd;--muted:#a9b8cc;--gold:#edc36e;--green:#55d6a8}
-body{background:radial-gradient(ellipse at 78% -8%,#29496e88 0,transparent 38%),radial-gradient(ellipse at 4% 42%,#142b4780 0,transparent 34%),var(--bg);letter-spacing:.05px}
-.wrap{max-width:1180px}
-header{background:rgba(7,16,29,.88);border-bottom:1px solid #ffffff12}
-.nav{height:82px}
-.logo{width:46px;height:46px;border-radius:15px;box-shadow:0 7px 24px #d6a44733;font-size:24px}
-.brand{letter-spacing:.2px}
-nav{gap:28px;font-weight:600}
-nav a{transition:color .2s}
-.btn{border-radius:13px;padding:11px 18px;transition:transform .2s,box-shadow .2s,border-color .2s}
-.btn:hover{transform:translateY(-2px);border-color:#e7b85c88;box-shadow:0 8px 24px #0003}
-.gold{box-shadow:0 8px 24px #d6a44722}
-.hero{padding:92px 0 70px;gap:54px}
-.tag,.badge{letter-spacing:.15px}
-h1{font-weight:900;letter-spacing:-1.2px;margin:22px 0 16px}
-.lead{font-size:17px;line-height:2.1}
-.smallnote{display:flex;align-items:center;gap:8px}
-.smallnote:before{content:"";width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #e7b85c20}
-.panel,.card{border-radius:23px;background:linear-gradient(145deg,rgba(24,43,68,.96),rgba(13,25,42,.98));border-color:#ffffff18;box-shadow:0 22px 65px #0004;transition:transform .22s,border-color .22s,box-shadow .22s}
-.panel{padding:28px;position:relative;overflow:hidden}
-.panel:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #edc36e20;border-radius:50%;left:-105px;bottom:-145px;box-shadow:0 0 0 22px #edc36e08,0 0 0 45px #edc36e05;pointer-events:none}
-.paneltop{font-weight:700}
-.big{font-size:42px;letter-spacing:-1px}
-.chart{height:125px}
-.chart path{filter:drop-shadow(0 0 5px #edc36e66)}
-section{padding:42px 0 58px;scroll-margin-top:90px}
-.heading{margin-bottom:22px}
-h2{font-size:29px;font-weight:850;letter-spacing:-.4px}
-.grid{gap:16px}
-.coin{display:flex;align-items:center;gap:7px}
-.card{padding:23px}
-.grid .card:hover,.features .feature:hover{transform:translateY(-4px);border-color:#edc36e66;box-shadow:0 20px 45px #0004}
-.price{font-size:24px;margin-top:17px;letter-spacing:-.4px}
-.sub{font-weight:700}
-.two{gap:20px}
-input,select{min-height:50px;border-radius:12px;background:#091525}
-.result{border-top:1px solid #ffffff12;padding-top:16px;font-size:27px}
-.features{gap:16px}
-.feature{border:1px solid #ffffff10;border-radius:16px;padding:17px;background:#ffffff05;transition:.2s}
-.feature h3{font-size:16px}
-footer{margin-top:10px;background:#060d17;border-color:#ffffff12}
-.foot{align-items:center}
-@media(max-width:800px){.hero{padding:55px 0 40px;gap:28px}.panel{padding:23px}}
-@media(max-width:560px){.nav{height:70px}.brand{font-size:18px}.logo{width:41px;height:41px}.hero{padding-top:38px}h1{font-size:38px}.lead{font-size:15px}.big{font-size:34px}section{padding:30px 0 42px}h2{font-size:24px}.card{padding:19px}}
-
-
-#account .card[hidden]{display:none}
-#account h3{font-size:18px;margin:0 0 8px}
-#account .grid .card{background:#0b1728;box-shadow:none;border-radius:15px;padding:16px}
-#account .grid .price{margin-top:8px}
-#account hr{opacity:.8}
-\n</style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#07111f;--panel:#0d1b2d;--panel2:#11243a;--line:#20364f;--text:#f4f7fb;--muted:#9aabc0;--gold:#e8bd69;--gold2:#f4d995;--green:#42c99a;--red:#ff7777;--shadow:0 24px 70px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1d3c5b 0,transparent 38%),radial-gradient(ellipse at 0% 35%,#14243a 0,transparent 34%),var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.topline{height:4px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}header{position:sticky;top:0;z-index:20;background:#07111feF;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:20px}.brandmark{width:44px;height:44px;border-radius:15px;background:linear-gradient(145deg,#f7dfa2,#c68e34);display:grid;place-items:center;color:#152238;font-size:25px;box-shadow:0 8px 24px #d6a94a35}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:3px;line-height:1.2}.links{display:flex;align-items:center;gap:28px;color:#c1ccda;font-size:14px}.links a:hover{color:var(--gold2)}.actions{display:flex;gap:10px;align-items:center}.btn{border:1px solid var(--line);border-radius:14px;padding:11px 19px;background:#102139;color:var(--text);cursor:pointer;transition:.2s;font-weight:700}.btn:hover{transform:translateY(-2px);border-color:#b78b43}.btn.gold{background:linear-gradient(135deg,#f4d995,#d6a343);color:#172338;border:0;box-shadow:0 10px 28px #d6a34325}.btn.ghost{background:transparent}.menu{display:none}.hero{padding:86px 0 60px;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border:1px solid #d5ad5a55;border-radius:99px;color:var(--gold2);background:#d5ad5a0d;font-size:13px}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px #42c99a18}.hero h1{font-size:clamp(38px,5.4vw,66px);line-height:1.35;letter-spacing:-1.5px;margin:22px 0 15px;font-weight:900}.hero h1 span{color:var(--gold)}.lead{font-size:17px;color:#aebdd0;max-width:590px;line-height:2.1}.heroBtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.note{font-size:12px;color:#9cabc0;margin-top:18px}.visual{position:relative;min-height:420px;border:1px solid #ffffff16;border-radius:28px;padding:25px;background:linear-gradient(145deg,#142a43,#0a1728 72%);box-shadow:var(--shadow);overflow:hidden}.visual:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:#d5a94a18;filter:blur(50px);top:-100px;left:-70px}.visualTop{display:flex;justify-content:space-between;align-items:center;position:relative}.pill{font-size:11px;border:1px solid #42c99a55;color:#6ee0b5;background:#42c99a12;border-radius:99px;padding:4px 10px}.visual h3{margin:28px 0 0;font-size:14px;color:#b6c4d5;font-weight:500}.bigvalue{font-size:40px;font-weight:900;direction:ltr;text-align:right;margin:2px 0}.change{font-size:12px;color:var(--green)}.chart{width:100%;height:150px;margin-top:12px;overflow:visible}.chart .area{fill:url(#area)}.chart .line{fill:none;stroke:#edc56e;stroke-width:3.5;stroke-linecap:round;filter:drop-shadow(0 0 7px #e8bd6966)}.miniStats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:8px}.miniStats div{padding:12px;border:1px solid #ffffff12;border-radius:14px;background:#ffffff06}.miniStats small{display:block;color:var(--muted);font-size:10px}.miniStats b{font-size:14px}.section{padding:55px 0}.sectionHead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.sectionHead h2{font-size:29px;margin:0;font-weight:900}.sectionHead p{margin:4px 0 0;color:var(--muted);font-size:14px}.tag{color:var(--gold2);font-size:12px;border:1px solid #d5ad5a44;border-radius:99px;padding:6px 12px}.marketGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.market{border:1px solid var(--line);background:linear-gradient(145deg,#102139,#0b192a);border-radius:19px;padding:19px;transition:.2s}.market:hover{transform:translateY(-4px);border-color:#a17b3f}.coin{display:flex;align-items:center;gap:10px}.coinIcon{width:38px;height:38px;border-radius:13px;background:#ffffff0d;display:grid;place-items:center;color:var(--gold);font-weight:900}.coin small{display:block;color:var(--muted);font-size:11px}.marketPrice{font-size:21px;font-weight:800;margin:16px 0 0;direction:ltr;text-align:right}.muted{color:var(--muted);font-size:12px}.up{color:var(--green);font-size:12px}.down{color:var(--red);font-size:12px}.disclaimer{font-size:11px;color:#91a2b8;margin-top:14px}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:linear-gradient(145deg,#11243a,#0c192a);border:1px solid var(--line);border-radius:22px;padding:25px;box-shadow:0 14px 40px #0002}.panel h3{margin:0 0 8px;font-size:20px}.panel p{color:var(--muted);font-size:13px;margin:0 0 20px}.field{margin:12px 0}.field label{display:block;color:#c7d1de;font-size:12px;margin-bottom:6px}.field input,.field select{width:100%;background:#081525;border:1px solid #2b4058;border-radius:12px;padding:13px;color:var(--text);outline:none}.field input:focus,.field select:focus{border-color:var(--gold)}.convertResult{margin-top:14px;padding:15px;border-radius:14px;background:#e8bd6912;border:1px solid #e8bd6933;color:var(--gold2);font-weight:800;min-height:55px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{padding:23px;border-radius:19px;background:#ffffff06;border:1px solid #ffffff12}.featureIcon{font-size:23px;color:var(--gold)}.feature h3{margin:8px 0 4px;font-size:16px}.feature p{margin:0;color:var(--muted);font-size:12px}.accountBanner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:linear-gradient(115deg,#172f49,#101d30);border:1px solid #b98e4c55;border-radius:24px;padding:28px}.accountBanner h2{margin:0;font-size:23px}.accountBanner p{margin:4px 0 0;color:var(--muted);font-size:13px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.step{border:1px solid var(--line);border-radius:17px;padding:18px;background:#ffffff05}.step b{display:block;color:var(--gold);font-size:13px}.step span{font-size:12px;color:var(--muted)}.faq{border-top:1px solid var(--line)}details{border-bottom:1px solid var(--line);padding:17px 0}summary{cursor:pointer;font-weight:700}details p{color:var(--muted);font-size:13px;margin-bottom:0}footer{border-top:1px solid #ffffff14;margin-top:45px;padding:36px 0 25px;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footlinks{display:flex;gap:18px;flex-wrap:wrap}.legal{margin-top:22px;padding-top:18px;border-top:1px solid #ffffff12;line-height:2}.mobileOnly{display:none}
+@media(max-width:850px){.links{display:none;position:absolute;top:81px;right:0;left:0;background:#081525;padding:20px 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:13px}.links.open{display:flex}.menu{display:inline-flex}.hero{grid-template-columns:1fr;gap:30px;padding-top:55px}.visual{min-height:370px}.marketGrid{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}
+@media(max-width:540px){.wrap{width:min(100% - 28px,1160px)}.nav{height:70px}.brand{font-size:17px}.brandmark{width:39px;height:39px}.actions .login{display:none}.links{top:69px}.hero{padding:43px 0}.hero h1{font-size:39px}.lead{font-size:14px}.visual{padding:18px;min-height:340px}.bigvalue{font-size:33px}.section{padding:38px 0}.sectionHead h2{font-size:23px}.marketGrid{gap:9px}.market{padding:13px}.marketPrice{font-size:17px}.features,.steps{grid-template-columns:1fr}.accountBanner{padding:22px}.foot{display:block}.footlinks{margin-top:15px}}
+</style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#"><span class="logo">و</span><span>وان ارز<small style="display:block;color:var(--muted);font-size:10px;letter-spacing:2px">ONE ARZ</small></span></a>
-<nav><a href="#markets" data-fa="بازارها" data-en="Markets">بازارها</a><a href="#convert" data-fa="تبدیل ارز" data-en="Converter">تبدیل ارز</a><a href="#services" data-fa="خدمات" data-en="Services">خدمات</a><a href="#account" data-fa="پنل کاربری" data-en="Account">پنل کاربری</a><a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a></nav>
-<button class="btn" id="lang">English</button></div></header>
-<main class="wrap">
-<section class="hero"><div><span class="tag" data-fa="اطلاعات بازار و ابزارهای ارزی" data-en="Currency insights and tools">اطلاعات بازار و ابزارهای ارزی</span>
-<h1 data-fa="دنیای ارز،<br><span>یک قدم تا شما</span>" data-en="Your currency world,<br><span>one step closer</span>">دنیای ارز،<br><span>یک قدم تا شما</span></h1>
-<p class="lead" data-fa="قیمت‌ها را بررسی کنید، ارزش ارزها را مقایسه کنید و با ابزارهای ساده، تصمیم آگاهانه‌تری بگیرید." data-en="Explore currency information, compare indicative values and use simple tools to make informed decisions.">قیمت‌ها را بررسی کنید، ارزش ارزها را مقایسه کنید و با ابزارهای ساده، تصمیم آگاهانه‌تری بگیرید.</p>
-<div class="actions"><a class="btn gold" href="#markets" data-fa="مشاهده بازارها" data-en="Explore markets">مشاهده بازارها</a><a class="btn" href="#convert" data-fa="محاسبه تبدیل ارز" data-en="Currency converter">محاسبه تبدیل ارز</a></div>
-<p class="smallnote" data-fa="نسخه نمایشی — هیچ معامله، واریز یا برداشتی انجام نمی‌شود." data-en="Demo only — no trading, deposits or withdrawals are available.">نسخه نمایشی — هیچ معامله، واریز یا برداشتی انجام نمی‌شود.</p></div>
-<div class="panel"><div class="paneltop"><span data-fa="نمای کلی بازار" data-en="Market overview">نمای کلی بازار</span><span class="badge" data-fa="داده نمونه" data-en="Sample data">داده نمونه</span></div><div class="big">€ 1,000.00</div><div class="muted" data-fa="نمایش گرافیکی نمونه، نه موجودی حساب" data-en="Illustration only, not an account balance">نمایش گرافیکی نمونه، نه موجودی حساب</div>
-<div class="chart"><svg viewBox="0 0 500 110" preserveAspectRatio="none"><path d="M0 90 C35 82 42 94 72 70 S110 83 145 58 S185 72 220 48 S260 61 300 35 S340 51 375 25 S430 36 500 8"/></svg></div><span class="badge">BTC / USD</span> <span class="badge">EUR / USD</span> <span class="badge">USDT / USD</span></div></section>
-<section id="markets"><div class="heading"><div><h2 data-fa="نمای بازار" data-en="Market snapshot">نمای بازار</h2><div class="muted" data-fa="نرخ‌های نمونه برای نمایش طراحی" data-en="Illustrative rates for preview">نرخ‌های نمونه برای نمایش طراحی</div></div><span class="badge" data-fa="غیرقابل معامله" data-en="Not tradable">غیرقابل معامله</span></div>
-<div class="grid"><article class="card"><div class="coin">₿ Bitcoin <span class="muted">BTC</span></div><div class="price">$ 67,420</div><div class="sub">▲ 2.4% · <span data-fa="نمونه" data-en="sample">نمونه</span></div></article>
-<article class="card"><div class="coin">₮ Tether <span class="muted">USDT</span></div><div class="price">$ 1.00</div><div class="sub">▲ 0.01% · <span data-fa="نمونه" data-en="sample">نمونه</span></div></article>
-<article class="card"><div class="coin">€ Euro <span class="muted">EUR</span></div><div class="price">$ 1.08</div><div class="sub">▲ 0.3% · <span data-fa="نمونه" data-en="sample">نمونه</span></div></article>
-<article class="card"><div class="coin">＄ US Dollar <span class="muted">USD</span></div><div class="price">1.00 USD</div><div class="muted" data-fa="واحد مبنا" data-en="Base unit">واحد مبنا</div></article></div><p class="muted" data-fa="تمام نرخ‌های این صفحه ساختگی و صرفاً برای نمایش رابط کاربری هستند." data-en="All rates on this page are illustrative placeholders for interface preview only.">تمام نرخ‌های این صفحه ساختگی و صرفاً برای نمایش رابط کاربری هستند.</p></section>
-<section class="two" id="convert"><div class="card"><h2 data-fa="ماشین‌حساب تبدیل ارز" data-en="Currency converter">ماشین‌حساب تبدیل ارز</h2><p class="muted" data-fa="این ابزار از نرخ نمونه استفاده می‌کند و نرخ زنده نیست." data-en="This tool uses sample rates, not live market data.">این ابزار از نرخ نمونه استفاده می‌کند و نرخ زنده نیست.</p>
-<label for="amount" data-fa="مقدار" data-en="Amount">مقدار</label><input id="amount" type="number" min="0" value="100">
-<label for="pair" data-fa="جفت ارز" data-en="Currency pair">جفت ارز</label><select id="pair"><option value="EUR-USD">EUR → USD</option><option value="USD-EUR">USD → EUR</option><option value="BTC-USD">BTC → USD</option><option value="USDT-USD">USDT → USD</option></select><div class="result" id="result">108 USD</div></div>
-<div class="card" id="services"><h2 data-fa="خدمات وان ارز" data-en="ONE ARZ services">خدمات وان ارز</h2><div class="features" style="grid-template-columns:1fr;margin-top:14px"><div class="feature"><h3 data-fa="رصد بازار" data-en="Market watch">رصد بازار</h3><p data-fa="مشاهده اطلاعات عمومی ارزها و مقایسه نرخ‌های مرجع." data-en="Explore public currency information and compare reference rates.">مشاهده اطلاعات عمومی ارزها و مقایسه نرخ‌های مرجع.</p></div><div class="feature"><h3 data-fa="ابزار تبدیل" data-en="Conversion tools">ابزار تبدیل</h3><p data-fa="محاسبه سریع ارزش تقریبی ارزها با نرخ‌های نمایشی." data-en="Estimate currency values using displayed sample rates.">محاسبه سریع ارزش تقریبی ارزها با نرخ‌های نمایشی.</p></div><div class="feature"><h3 data-fa="تجربه دو زبانه" data-en="Bilingual experience">تجربه دو زبانه</h3><p data-fa="رابط فارسی و انگلیسی برای دسترسی آسان‌تر." data-en="Persian and English interface for easier access.">رابط فارسی و انگلیسی برای دسترسی آسان‌تر.</p></div></div></div></section>
-
-<section id="account">
-  <div class="heading">
-    <div><h2 data-fa="پنل شخصی شما" data-en="Your personal dashboard">پنل شخصی شما</h2>
-    <div class="muted" data-fa="پیش‌نمایش محیط کاربری و کیف پول" data-en="Preview of your account and wallet">پیش‌نمایش محیط کاربری و کیف پول</div></div>
-    <span class="badge" data-fa="حالت آزمایشی" data-en="Demo mode">حالت آزمایشی</span>
-  </div>
-  <div class="two">
-    <div class="card" id="loginCard">
-      <h3 data-fa="ورود به حساب آزمایشی" data-en="Demo account sign in">ورود به حساب آزمایشی</h3>
-      <p class="muted" data-fa="برای مشاهده ظاهر پنل، اطلاعات آزمایشی وارد کنید؛ رمز واقعی خود را وارد نکنید." data-en="Enter test details to preview the dashboard. Do not use a real password.">برای مشاهده ظاهر پنل، اطلاعات آزمایشی وارد کنید؛ رمز واقعی خود را وارد نکنید.</p>
-      <form id="demoLogin">
-        <label for="demoUser" data-fa="ایمیل یا نام کاربری آزمایشی" data-en="Demo email or username">ایمیل یا نام کاربری آزمایشی</label>
-        <input id="demoUser" autocomplete="off" placeholder="demo@example.com" required>
-        <label for="demoPass" data-fa="رمز عبور آزمایشی" data-en="Demo password">رمز عبور آزمایشی</label>
-        <input id="demoPass" type="password" autocomplete="new-password" placeholder="••••••••" required>
-        <button class="btn gold" type="submit" style="margin-top:16px;width:100%" data-fa="نمایش پنل آزمایشی" data-en="Preview dashboard">نمایش پنل آزمایشی</button>
-      </form>
-      <p class="muted" style="margin-top:14px" data-fa="این فرم به سرور متصل نیست و رمز عبور را ذخیره یا ارسال نمی‌کند." data-en="This form is not connected to a server and does not store or transmit passwords.">این فرم به سرور متصل نیست و رمز عبور را ذخیره یا ارسال نمی‌کند.</p>
-    </div>
-    <div class="card" id="walletCard">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
-        <h3 style="margin:0" data-fa="نمای کلی کیف پول" data-en="Wallet overview">نمای کلی کیف پول</h3>
-        <span class="badge" data-fa="اطلاعات ساختگی" data-en="Sample data">اطلاعات ساختگی</span>
-      </div>
-      <div class="muted" style="margin-top:20px" data-fa="موجودی نمایشی" data-en="Illustrative balance">موجودی نمایشی</div>
-      <div class="big" style="font-size:34px">0.0000 <span style="font-size:16px;color:var(--gold)">BTC</span></div>
-      <div class="muted" data-fa="ارزش تقریبی: ۰ دلار" data-en="Estimated value: $0">ارزش تقریبی: ۰ دلار</div>
-      <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
-      <div class="muted" data-fa="آدرس کیف پول نمونه" data-en="Sample wallet address">آدرس کیف پول نمونه</div>
-      <div dir="ltr" style="word-break:break-all;background:#091525;border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:8px;font-size:12px">DEMO-ONLY-NO-REAL-WALLET-ADDRESS</div>
-      <p class="muted" data-fa="این صفحه کیف پول واقعی نیست؛ امکان واریز، برداشت یا نگهداری رمزارز وجود ندارد." data-en="This is not a real wallet. Deposits, withdrawals or crypto custody are not available.">این صفحه کیف پول واقعی نیست؛ امکان واریز، برداشت یا نگهداری رمزارز وجود ندارد.</p>
-    </div>
-  </div>
-  <div class="card" id="accountWelcome" hidden style="margin-top:16px">
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
-      <div><h3 data-fa="خوش آمدید به پنل آزمایشی وان ارز" data-en="Welcome to the ONE ARZ demo dashboard">خوش آمدید به پنل آزمایشی وان ارز</h3>
-      <p class="muted" id="welcomeUser"></p></div>
-      <button class="btn" id="demoLogout" data-fa="خروج از پنل" data-en="Sign out">خروج از پنل</button>
-    </div>
-    <div class="grid" style="margin-top:16px">
-      <div class="card"><div class="muted" data-fa="موجودی کل" data-en="Total balance">موجودی کل</div><div class="price">$0.00</div></div>
-      <div class="card"><div class="muted" data-fa="تراکنش‌ها" data-en="Transactions">تراکنش‌ها</div><div class="price">0</div></div>
-      <div class="card"><div class="muted" data-fa="وضعیت حساب" data-en="Account status">وضعیت حساب</div><div class="price" style="font-size:17px;color:var(--gold)" data-fa="آزمایشی" data-en="Demo">آزمایشی</div></div>
-      <div class="card"><div class="muted" data-fa="امنیت" data-en="Security">امنیت</div><div class="price" style="font-size:17px;color:var(--green)" data-fa="پیش‌نمایش" data-en="Preview">پیش‌نمایش</div></div>
-    </div>
-    <div class="card" style="margin-top:16px">
-      <div class="heading"><div><h3 data-fa="دارایی‌های نمایشی" data-en="Demo assets">دارایی‌های نمایشی</h3><div class="muted" data-fa="مقادیر زیر فقط نمونه رابط کاربری هستند." data-en="These values are interface samples only.">مقادیر زیر فقط نمونه رابط کاربری هستند.</div></div><span class="badge" data-fa="بدون ارزش مالی" data-en="No monetary value">بدون ارزش مالی</span></div>
-      <div class="grid">
-        <div class="card"><div class="coin">₿ Bitcoin · BTC</div><div class="price">0.0000 BTC</div></div>
-        <div class="card"><div class="coin">₮ Tether · USDT</div><div class="price">0.00 USDT</div></div>
-        <div class="card"><div class="coin">€ Euro · EUR</div><div class="price">0.00 EUR</div></div>
-        <div class="card"><div class="coin">$ US Dollar · USD</div><div class="price">0.00 USD</div></div>
-      </div>
-    </div>
-    <div class="card" style="margin-top:16px;overflow-x:auto">
-      <div class="heading"><div><h3 data-fa="تاریخچه فعالیت‌ها" data-en="Activity history">تاریخچه فعالیت‌ها</h3><div class="muted" data-fa="سوابق ساختگی برای نمایش چیدمان پنل" data-en="Sample entries to preview the dashboard layout">سوابق ساختگی برای نمایش چیدمان پنل</div></div><span class="badge" data-fa="نمونه" data-en="Sample">نمونه</span></div>
-      <table style="width:100%;border-collapse:collapse;min-width:460px;text-align:right">
-        <thead><tr style="color:var(--muted);border-bottom:1px solid var(--line)"><th style="padding:12px" data-fa="فعالیت" data-en="Activity">فعالیت</th><th style="padding:12px" data-fa="مبلغ" data-en="Amount">مبلغ</th><th style="padding:12px" data-fa="تاریخ" data-en="Date">تاریخ</th><th style="padding:12px" data-fa="وضعیت" data-en="Status">وضعیت</th></tr></thead>
-        <tbody><tr style="border-bottom:1px solid #ffffff12"><td style="padding:12px" data-fa="حساب آزمایشی ایجاد شد" data-en="Demo account preview">حساب آزمایشی ایجاد شد</td><td style="padding:12px" dir="ltr">—</td><td style="padding:12px">—</td><td style="padding:12px;color:var(--gold)" data-fa="نمایشی" data-en="Demo">نمایشی</td></tr><tr><td style="padding:12px" data-fa="هیچ تراکنش واقعی ثبت نشده است" data-en="No real transactions recorded">هیچ تراکنش واقعی ثبت نشده است</td><td style="padding:12px" dir="ltr">0.00</td><td style="padding:12px">—</td><td style="padding:12px;color:var(--muted)" data-fa="—" data-en="—">—</td></tr></tbody>
-      </table>
-    </div>
-    <div class="card" style="margin-top:16px">
-      <h3 data-fa="امنیت و تنظیمات حساب" data-en="Account security and settings">امنیت و تنظیمات حساب</h3>
-      <p class="muted" data-fa="برای فعال‌سازی واقعی ورود، ثبت‌نام و مدیریت رمز عبور، باید سرور امن، پایگاه داده، هش رمز عبور، بازیابی حساب و احراز هویت چندمرحله‌ای پیاده‌سازی شود. این نسخه فقط پیش‌نمایش است." data-en="Real sign-up, sign-in and password management require a secure server, database, password hashing, account recovery and multi-factor authentication. This version is preview-only.">برای فعال‌سازی واقعی ورود، ثبت‌نام و مدیریت رمز عبور، باید سرور امن، پایگاه داده، هش رمز عبور، بازیابی حساب و احراز هویت چندمرحله‌ای پیاده‌سازی شود. این نسخه فقط پیش‌نمایش است.</p>
-      <span class="badge" data-fa="ورود واقعی غیرفعال" data-en="Real authentication disabled">ورود واقعی غیرفعال</span>
-    </div>
-  </div>
+<div class="topline"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="brandmark">و</span><span><span data-fa="وان‌ارز" data-en="ONE ARZ">وان‌ارز</span><small>ONE ARZ</small></span></a>
+<nav class="links" id="navLinks"><a href="#markets" data-fa="بازار ارز" data-en="Markets">بازار ارز</a><a href="#convert" data-fa="تبدیل ارز" data-en="Converter">تبدیل ارز</a><a href="#services" data-fa="خدمات" data-en="Services">خدمات</a><a href="#account" data-fa="حساب کاربری" data-en="Account">حساب کاربری</a><a href="#faq" data-fa="سؤالات متداول" data-en="FAQ">سؤالات متداول</a></nav>
+<div class="actions"><button class="btn ghost" id="langBtn">English</button><a class="btn login" href="#account" data-fa="ورود کاربران" data-en="Client access">ورود کاربران</a><button class="btn menu" id="menuBtn" aria-label="menu">☰</button></div>
+</div></header>
+<main id="home">
+<section class="wrap hero">
+<div><span class="eyebrow"><i class="dot"></i><span data-fa="پلتفرم اطلاعات و ابزارهای ارزی" data-en="Currency information & tools platform">پلتفرم اطلاعات و ابزارهای ارزی</span></span>
+<h1 data-fa="مدیریت هوشمندتر<br><span>دنیای ارز شما</span>" data-en="A smarter way to<br><span>navigate currencies</span>">مدیریت هوشمندتر<br><span>دنیای ارز شما</span></h1>
+<p class="lead" data-fa="بازار ارز را بررسی کنید، نرخ‌ها را مقایسه کنید و با ابزارهای ساده و شفاف، تصمیم آگاهانه‌تری بگیرید." data-en="Explore currency markets, compare indicative rates and make more informed decisions with clear, easy-to-use tools.">بازار ارز را بررسی کنید، نرخ‌ها را مقایسه کنید و با ابزارهای ساده و شفاف، تصمیم آگاهانه‌تری بگیرید.</p>
+<div class="heroBtns"><a class="btn gold" href="#markets" data-fa="مشاهده بازار" data-en="Explore markets">مشاهده بازار</a><a class="btn" href="#convert" data-fa="محاسبه تبدیل ارز" data-en="Currency converter">محاسبه تبدیل ارز</a></div>
+<div class="note" data-fa="اطلاعات این نسخه جنبه نمایشی و آموزشی دارد؛ سفارش، واریز و برداشت واقعی فعال نیست." data-en="This version is informational and illustrative. Live orders, deposits and withdrawals are not enabled.">اطلاعات این نسخه جنبه نمایشی و آموزشی دارد؛ سفارش، واریز و برداشت واقعی فعال نیست.</div>
+</div>
+<div class="visual"><div class="visualTop"><span class="muted" data-fa="نمای کلی بازار · نمونه" data-en="Market overview · sample">نمای کلی بازار · نمونه</span><span class="pill" data-fa="داده آزمایشی" data-en="Sample data">داده آزمایشی</span></div>
+<h3 data-fa="ارزش نمونه سبد ارزی" data-en="Illustrative portfolio value">ارزش نمونه سبد ارزی</h3><div class="bigvalue">€ 1,000.00</div><div class="change" data-fa="نمایش گرافیکی نمونه · بدون موجودی واقعی" data-en="Illustrative graphic · no real balance">نمایش گرافیکی نمونه · بدون موجودی واقعی</div>
+<svg class="chart" viewBox="0 0 520 160" preserveAspectRatio="none" aria-label="illustrative chart"><defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e8bd69" stop-opacity=".28"/><stop offset="1" stop-color="#e8bd69" stop-opacity="0"/></linearGradient></defs><path class="area" d="M0 132 C35 126 45 92 80 104 S125 120 155 84 S205 100 230 65 S280 95 310 56 S360 82 390 40 S445 61 520 14 L520 160 L0 160Z"/><path class="line" d="M0 132 C35 126 45 92 80 104 S125 120 155 84 S205 100 230 65 S280 95 310 56 S360 82 390 40 S445 61 520 14"/></svg>
+<div class="miniStats"><div><small data-fa="نمایش" data-en="Display">نمایش</small><b data-fa="آزمایشی" data-en="Demo">آزمایشی</b></div><div><small data-fa="نوع داده" data-en="Data type">نوع داده</small><b data-fa="نمونه" data-en="Sample">نمونه</b></div><div><small data-fa="معامله" data-en="Trading">معامله</small><b data-fa="غیرفعال" data-en="Disabled">غیرفعال</b></div></div>
+</div>
 </section>
-\n<section id="about"><div class="card"><h2 data-fa="درباره وان ارز" data-en="About ONE ARZ">درباره وان ارز</h2><p class="muted" data-fa="وان ارز در این مرحله یک نمونه اولیه اطلاعاتی است. پیش از ارائه هرگونه خدمت مالی یا اجرای معامله، هویت کسب‌وکار، اطلاعات تماس، شرایط استفاده، سیاست حریم خصوصی، سازوکارهای امنیتی و مجوزهای قانونی مربوط باید تکمیل و تأیید شوند." data-en="ONE ARZ is currently an informational prototype. Business identity, contact details, terms, privacy policy, security controls and all applicable authorizations must be verified before any financial service or transaction is offered.">وان ارز در این مرحله یک نمونه اولیه اطلاعاتی است. پیش از ارائه هرگونه خدمت مالی یا اجرای معامله، هویت کسب‌وکار، اطلاعات تماس، شرایط استفاده، سیاست حریم خصوصی، سازوکارهای امنیتی و مجوزهای قانونی مربوط باید تکمیل و تأیید شوند.</p></div></section>
-</main><footer><div class="wrap foot"><span>© 2026 ONE ARZ</span><span data-fa="نسخه نمایشی؛ بدون ثبت سفارش، واریز یا برداشت" data-en="Demo only; no orders, deposits or withdrawals">نسخه نمایشی؛ بدون ثبت سفارش، واریز یا برداشت</span></div></footer>
+<section class="wrap section" id="markets"><div class="sectionHead"><div><h2 data-fa="بازارهای منتخب" data-en="Selected markets">بازارهای منتخب</h2><p data-fa="نمایش نمونه نرخ‌ها برای آشنایی با محیط پلتفرم" data-en="Illustrative rates to preview the platform interface">نمایش نمونه نرخ‌ها برای آشنایی با محیط پلتفرم</p></div><span class="tag" data-fa="نرخ زنده متصل نیست" data-en="No live feed connected">نرخ زنده متصل نیست</span></div>
+<div class="marketGrid">
+<div class="market"><div class="coin"><span class="coinIcon">€</span><span>EUR / USD<small>Euro · US Dollar</small></span></div><div class="marketPrice">1.08</div><div class="muted" data-fa="نرخ نمونه" data-en="Sample rate">نرخ نمونه</div></div>
+<div class="market"><div class="coin"><span class="coinIcon">₿</span><span>BTC / USD<small>Bitcoin · US Dollar</small></span></div><div class="marketPrice">—</div><div class="muted" data-fa="قیمت زنده متصل نیست" data-en="Live price unavailable">قیمت زنده متصل نیست</div></div>
+<div class="market"><div class="coin"><span class="coinIcon">₮</span><span>USDT / USD<small>Tether · US Dollar</small></span></div><div class="marketPrice">1.00</div><div class="muted" data-fa="نرخ نمونه" data-en="Sample rate">نرخ نمونه</div></div>
+<div class="market"><div class="coin"><span class="coinIcon">$</span><span>USD / EUR<small>US Dollar · Euro</small></span></div><div class="marketPrice">0.93</div><div class="muted" data-fa="نرخ نمونه" data-en="Sample rate">نرخ نمونه</div></div>
+</div><div class="disclaimer" data-fa="نرخ‌های فوق صرفاً مثال رابط کاربری‌اند و نباید برای تصمیم مالی یا معامله استفاده شوند." data-en="The rates above are UI examples only and must not be used for financial decisions or trading.">نرخ‌های فوق صرفاً مثال رابط کاربری‌اند و نباید برای تصمیم مالی یا معامله استفاده شوند.</div>
+</section>
+<section class="wrap section" id="convert"><div class="sectionHead"><div><h2 data-fa="ماشین‌حساب تبدیل ارز" data-en="Currency converter">ماشین‌حساب تبدیل ارز</h2><p data-fa="محاسبه بر اساس نرخ‌های نمونه همین صفحه" data-en="Calculations use this page’s illustrative rates">محاسبه بر اساس نرخ‌های نمونه همین صفحه</p></div></div>
+<div class="two"><div class="panel"><h3 data-fa="محاسبه سریع" data-en="Quick calculation">محاسبه سریع</h3><p data-fa="مقدار و ارز مبدأ و مقصد را انتخاب کنید." data-en="Choose an amount, source and target currency.">مقدار و ارز مبدأ و مقصد را انتخاب کنید.</p>
+<div class="field"><label for="amount" data-fa="مقدار" data-en="Amount">مقدار</label><input id="amount" type="number" min="0" step="any" value="100"></div>
+<div class="two" style="gap:10px"><div class="field"><label for="from" data-fa="از" data-en="From">از</label><select id="from"><option value="EUR">EUR</option><option value="USD">USD</option><option value="USDT">USDT</option></select></div><div class="field"><label for="to" data-fa="به" data-en="To">به</label><select id="to"><option value="USD">USD</option><option value="EUR">EUR</option><option value="USDT">USDT</option></select></div></div>
+<button class="btn gold" id="calculate" style="width:100%" data-fa="محاسبه" data-en="Calculate">محاسبه</button><div class="convertResult" id="result" aria-live="polite">100 EUR ≈ 108.00 USD</div><div class="disclaimer" data-fa="محاسبه‌گر آزمایشی است و نرخ قطعی یا پیشنهاد معامله محسوب نمی‌شود." data-en="This is a demo calculator, not a firm quote or trading recommendation.">محاسبه‌گر آزمایشی است و نرخ قطعی یا پیشنهاد معامله محسوب نمی‌شود.</div></div>
+<div class="panel"><h3 data-fa="شفافیت در اولویت است" data-en="Transparency comes first">شفافیت در اولویت است</h3><p data-fa="وان‌ارز برای ارائه تجربه‌ای قابل‌فهم طراحی شده است. وضعیت هر قابلیت باید روشن باشد و اطلاعات نمونه با داده واقعی اشتباه گرفته نشود." data-en="ONE ARZ is designed for a clear user experience. Every feature’s status should be explicit, and sample information must never be mistaken for real data.">وان‌ارز برای ارائه تجربه‌ای قابل‌فهم طراحی شده است. وضعیت هر قابلیت باید روشن باشد و اطلاعات نمونه با داده واقعی اشتباه گرفته نشود.</p><div class="feature" style="margin-top:12px"><div class="featureIcon">◇</div><h3 data-fa="اطلاعات روشن" data-en="Clear information">اطلاعات روشن</h3><p data-fa="نرخ‌ها و وضعیت خدمات با برچسب مشخص نمایش داده می‌شوند." data-en="Rates and service availability are clearly labelled.">نرخ‌ها و وضعیت خدمات با برچسب مشخص نمایش داده می‌شوند.</p></div><div class="feature" style="margin-top:12px"><div class="featureIcon">⌁</div><h3 data-fa="امنیت پیش از عملیات" data-en="Security before operations">امنیت پیش از عملیات</h3><p data-fa="امکانات حساب و تراکنش تنها پس از اتصال زیرساخت امن فعال می‌شوند." data-en="Account and transaction features require secure backend integration first.">امکانات حساب و تراکنش تنها پس از اتصال زیرساخت امن فعال می‌شوند.</p></div></div></div>
+</section>
+<section class="wrap section" id="services"><div class="sectionHead"><div><h2 data-fa="تجربه‌ای برای کنترل بیشتر" data-en="A clearer financial experience">تجربه‌ای برای کنترل بیشتر</h2><p data-fa="ساختار آماده برای توسعه مرحله‌ای خدمات پلتفرم" data-en="A foundation for phased platform development">ساختار آماده برای توسعه مرحله‌ای خدمات پلتفرم</p></div></div>
+<div class="features"><div class="feature"><div class="featureIcon">◈</div><h3 data-fa="نمای بازار" data-en="Market overview">نمای بازار</h3><p data-fa="دسترسی یکجا به جفت‌ارزهای منتخب و وضعیت داده‌ها." data-en="A single view of selected currency pairs and data status.">دسترسی یکجا به جفت‌ارزهای منتخب و وضعیت داده‌ها.</p></div><div class="feature"><div class="featureIcon">⇄</div><h3 data-fa="ابزار تبدیل" data-en="Conversion tools">ابزار تبدیل</h3><p data-fa="محاسبه سریع تبدیل با نرخ‌های نمونه و قابل‌تشخیص." data-en="Quick conversion calculations using clearly identified sample rates.">محاسبه سریع تبدیل با نرخ‌های نمونه و قابل‌تشخیص.</p></div><div class="feature"><div class="featureIcon">▣</div><h3 data-fa="حساب کاربری" data-en="Client account">حساب کاربری</h3><p data-fa="بخش حساب برای اتصال آینده به سامانه احراز هویت امن آماده می‌شود." data-en="The account area is prepared for future secure identity integration.">بخش حساب برای اتصال آینده به سامانه احراز هویت امن آماده می‌شود.</p></div></div>
+</section>
+<section class="wrap section" id="account"><div class="accountBanner"><div><h2 data-fa="حساب کاربری وان‌ارز" data-en="Your ONE ARZ account">حساب کاربری وان‌ارز</h2><p data-fa="درگاه ورود و خدمات مالی پس از تکمیل اتصال امن و الزامات قانونی فعال خواهد شد." data-en="Account access and financial services will be enabled after secure integration and regulatory requirements are complete.">درگاه ورود و خدمات مالی پس از تکمیل اتصال امن و الزامات قانونی فعال خواهد شد.</p></div><span class="tag" data-fa="اتصال سامانه در دست توسعه" data-en="Backend integration pending">اتصال سامانه در دست توسعه</span></div>
+<div class="steps"><div class="step"><b data-fa="مرحله ۰۱" data-en="STEP 01">مرحله ۰۱</b><span data-fa="تکمیل هویت حقوقی و اطلاعات مجوزهای قابل استعلام" data-en="Verify legal entity and verifiable licensing details">تکمیل هویت حقوقی و اطلاعات مجوزهای قابل استعلام</span></div><div class="step"><b data-fa="مرحله ۰۲" data-en="STEP 02">مرحله ۰۲</b><span data-fa="راه‌اندازی احراز هویت، امنیت حساب و زیرساخت داده" data-en="Implement identity checks, account security and data infrastructure">راه‌اندازی احراز هویت، امنیت حساب و زیرساخت داده</span></div><div class="step"><b data-fa="مرحله ۰۳" data-en="STEP 03">مرحله ۰۳</b><span data-fa="فعال‌سازی خدمات مجاز پس از آزمون و تأییدهای لازم" data-en="Enable permitted services after testing and required approvals">فعال‌سازی خدمات مجاز پس از testing و تأییدهای لازم</span></div></div>
+</section>
+<section class="wrap section" id="faq"><div class="sectionHead"><div><h2 data-fa="سؤالات متداول" data-en="Frequently asked questions">سؤالات متداول</h2><p data-fa="پاسخ‌های کوتاه درباره وضعیت فعلی سایت" data-en="Quick answers about the current site status">پاسخ‌های کوتاه درباره وضعیت فعلی سایت</p></div></div>
+<div class="faq"><details><summary data-fa="آیا قیمت‌ها زنده هستند؟" data-en="Are prices live?">آیا قیمت‌ها زنده هستند؟</summary><p data-fa="خیر. اعداد فعلی نمونه‌اند و اتصال منبع داده زنده هنوز انجام نشده است." data-en="No. Current figures are samples; a live market data feed is not connected yet.">خیر. اعداد فعلی نمونه‌اند و اتصال منبع داده زنده هنوز انجام نشده است.</p></details><details><summary data-fa="آیا می‌توانم واریز یا برداشت انجام دهم؟" data-en="Can I deposit or withdraw?">آیا می‌توانم واریز یا برداشت انجام دهم؟</summary><p data-fa="خیر. هیچ عملیات مالی در این نسخه فعال نیست. تا آماده‌شدن زیرساخت امن و الزامات قانونی، وجهی دریافت یا منتقل نمی‌شود." data-en="No. Financial operations are not enabled in this version. No funds are accepted or transferred until secure infrastructure and regulatory requirements are in place.">خیر. هیچ عملیات مالی در این نسخه فعال نیست. تا آماده‌شدن زیرساخت امن و الزامات قانونی، وجهی دریافت یا منتقل نمی‌شود.</p></details><details><summary data-fa="چطور با پشتیبانی تماس بگیرم؟" data-en="How can I contact support?">چطور با پشتیبانی تماس بگیرم؟</summary><p data-fa="اطلاعات تماس رسمی باید پس از ثبت و تأیید اطلاعات شرکت در همین بخش منتشر شود." data-en="Official contact details should be published here after the company information is verified.">اطلاعات تماس رسمی باید پس از ثبت و تأیید اطلاعات شرکت در همین بخش منتشر شود.</p></details></div>
+</section>
+</main>
+<footer><div class="wrap"><div class="foot"><a class="brand" href="#home"><span class="brandmark">و</span><span>وان‌ارز<small>ONE ARZ</small></span></a><div class="footlinks"><a href="#markets" data-fa="بازار" data-en="Markets">بازار</a><a href="#convert" data-fa="تبدیل ارز" data-en="Converter">تبدیل ارز</a><a href="#account" data-fa="حساب کاربری" data-en="Account">حساب کاربری</a><a href="#faq" data-fa="پرسش‌ها" data-en="FAQ">پرسش‌ها</a></div></div><div class="legal" data-fa="© وان‌ارز. تمامی حقوق محفوظ است. این وب‌سایت در وضعیت فعلی صرفاً ابزار اطلاعاتی و نمایشی است و خدمات صرافی، نگهداری دارایی، انتقال وجه یا مشاوره سرمایه‌گذاری ارائه نمی‌کند. نام نهاد ناظر، شماره مجوز و مشخصات شرکت تا زمان راستی‌آزمایی منتشر نمی‌شود." data-en="© ONE ARZ. All rights reserved. In its current state, this website is informational and illustrative only; it does not provide exchange, custody, money transfer or investment advisory services. Regulator names, licence numbers and company details will not be published until verified.">© وان‌ارز. تمامی حقوق محفوظ است. این وب‌سایت در وضعیت فعلی صرفاً ابزار اطلاعاتی و نمایشی است و خدمات صرافی، نگهداری دارایی، انتقال وجه یا مشاوره سرمایه‌گذاری ارائه نمی‌کند. نام نهاد ناظر، شماره مجوز و مشخصات شرکت تا زمان راستی‌آزمایی منتشر نمی‌شود.</div></div></footer>
 <script>
-const rates={'EUR-USD':1.08,'USD-EUR':1/1.08,'BTC-USD':67420,'USDT-USD':1};
-const amount=document.getElementById('amount'),pair=document.getElementById('pair'),result=document.getElementById('result');
-function calc(){const value=Math.max(0,Number(amount.value)||0)*rates[pair.value];result.textContent=value.toLocaleString('en-US',{maximumFractionDigits:4})+' '+pair.value.split('-')[1]}
-amount.addEventListener('input',calc);pair.addEventListener('change',calc);calc();
-
-const demoLogin=document.getElementById('demoLogin');
-const loginCard=document.getElementById('loginCard');
-const accountWelcome=document.getElementById('accountWelcome');
-const welcomeUser=document.getElementById('welcomeUser');
-function showDemoAccount(user){
-  loginCard.hidden=true;accountWelcome.hidden=false;
-  welcomeUser.textContent=(document.documentElement.lang==='en'?'Signed in as: ':'ورود آزمایشی با شناسه: ')+user;
-}
-demoLogin.addEventListener('submit',e=>{
-  e.preventDefault();
-  const user=document.getElementById('demoUser').value.trim();
-  const pass=document.getElementById('demoPass').value;
-  if(!user||!pass)return;
-  showDemoAccount(user);
-  document.getElementById('demoPass').value='';
-});
-document.getElementById('demoLogout').addEventListener('click',()=>{
-  accountWelcome.hidden=true;loginCard.hidden=false;demoLogin.reset();
-});
-\nlet english=false;document.getElementById('lang').addEventListener('click',()=>{english=!english;document.documentElement.lang=english?'en':'fa';document.documentElement.dir=english?'ltr':'rtl';document.getElementById('lang').textContent=english?'فارسی':'English';document.querySelectorAll('[data-fa]').forEach(el=>el.innerHTML=english?el.dataset.en:el.dataset.fa)});
-</script></body></html>
+const rates={EUR:{USD:1.08,USDT:1.08},USD:{EUR:1/1.08,USDT:1},USDT:{EUR:1/1.08,USD:1}};
+const $=id=>document.getElementById(id);
+function calc(){const amount=Number($('amount').value),from=$('from').value,to=$('to').value;if(!Number.isFinite(amount)||amount<0){$('result').textContent='مقدار معتبر وارد کنید';return}const result=from===to?amount:amount*(rates[from]?.[to]||1);$('result').textContent=amount.toLocaleString(undefined,{maximumFractionDigits:6})+' '+from+' ≈ '+result.toLocaleString(undefined,{maximumFractionDigits:6})+' '+to}
+$('calculate').addEventListener('click',calc);$('amount').addEventListener('input',calc);$('from').addEventListener('change',calc);$('to').addEventListener('change',calc);
+let lang='fa';$('langBtn').addEventListener('click',()=>{lang=lang==='fa'?'en':'fa';document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';document.querySelectorAll('[data-fa][data-en]').forEach(el=>el.innerHTML=el.dataset[lang]);$('langBtn').textContent=lang==='fa'?'English':'فارسی';});
+$('menuBtn').addEventListener('click',()=>$('navLinks').classList.toggle('open'));document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>$('navLinks').classList.remove('open')));
+calc();
+</script>
+</body></html>
