@@ -68,11 +68,17 @@ footer{margin-top:10px;background:#060d17;border-color:#ffffff12}
 @media(max-width:800px){.hero{padding:55px 0 40px;gap:28px}.panel{padding:23px}}
 @media(max-width:560px){.nav{height:70px}.brand{font-size:18px}.logo{width:41px;height:41px}.hero{padding-top:38px}h1{font-size:38px}.lead{font-size:15px}.big{font-size:34px}section{padding:30px 0 42px}h2{font-size:24px}.card{padding:19px}}
 
-</style>
+
+#account .card[hidden]{display:none}
+#account h3{font-size:18px;margin:0 0 8px}
+#account .grid .card{background:#0b1728;box-shadow:none;border-radius:15px;padding:16px}
+#account .grid .price{margin-top:8px}
+#account hr{opacity:.8}
+\n</style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#"><span class="logo">و</span><span>وان ارز<small style="display:block;color:var(--muted);font-size:10px;letter-spacing:2px">ONE ARZ</small></span></a>
-<nav><a href="#markets" data-fa="بازارها" data-en="Markets">بازارها</a><a href="#convert" data-fa="تبدیل ارز" data-en="Converter">تبدیل ارز</a><a href="#services" data-fa="خدمات" data-en="Services">خدمات</a><a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a></nav>
+<nav><a href="#markets" data-fa="بازارها" data-en="Markets">بازارها</a><a href="#convert" data-fa="تبدیل ارز" data-en="Converter">تبدیل ارز</a><a href="#services" data-fa="خدمات" data-en="Services">خدمات</a><a href="#account" data-fa="پنل کاربری" data-en="Account">پنل کاربری</a><a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a></nav>
 <button class="btn" id="lang">English</button></div></header>
 <main class="wrap">
 <section class="hero"><div><span class="tag" data-fa="اطلاعات بازار و ابزارهای ارزی" data-en="Currency insights and tools">اطلاعات بازار و ابزارهای ارزی</span>
@@ -91,12 +97,80 @@ footer{margin-top:10px;background:#060d17;border-color:#ffffff12}
 <label for="amount" data-fa="مقدار" data-en="Amount">مقدار</label><input id="amount" type="number" min="0" value="100">
 <label for="pair" data-fa="جفت ارز" data-en="Currency pair">جفت ارز</label><select id="pair"><option value="EUR-USD">EUR → USD</option><option value="USD-EUR">USD → EUR</option><option value="BTC-USD">BTC → USD</option><option value="USDT-USD">USDT → USD</option></select><div class="result" id="result">108 USD</div></div>
 <div class="card" id="services"><h2 data-fa="خدمات وان ارز" data-en="ONE ARZ services">خدمات وان ارز</h2><div class="features" style="grid-template-columns:1fr;margin-top:14px"><div class="feature"><h3 data-fa="رصد بازار" data-en="Market watch">رصد بازار</h3><p data-fa="مشاهده اطلاعات عمومی ارزها و مقایسه نرخ‌های مرجع." data-en="Explore public currency information and compare reference rates.">مشاهده اطلاعات عمومی ارزها و مقایسه نرخ‌های مرجع.</p></div><div class="feature"><h3 data-fa="ابزار تبدیل" data-en="Conversion tools">ابزار تبدیل</h3><p data-fa="محاسبه سریع ارزش تقریبی ارزها با نرخ‌های نمایشی." data-en="Estimate currency values using displayed sample rates.">محاسبه سریع ارزش تقریبی ارزها با نرخ‌های نمایشی.</p></div><div class="feature"><h3 data-fa="تجربه دو زبانه" data-en="Bilingual experience">تجربه دو زبانه</h3><p data-fa="رابط فارسی و انگلیسی برای دسترسی آسان‌تر." data-en="Persian and English interface for easier access.">رابط فارسی و انگلیسی برای دسترسی آسان‌تر.</p></div></div></div></section>
-<section id="about"><div class="card"><h2 data-fa="درباره وان ارز" data-en="About ONE ARZ">درباره وان ارز</h2><p class="muted" data-fa="وان ارز در این مرحله یک نمونه اولیه اطلاعاتی است. پیش از ارائه هرگونه خدمت مالی یا اجرای معامله، هویت کسب‌وکار، اطلاعات تماس، شرایط استفاده، سیاست حریم خصوصی، سازوکارهای امنیتی و مجوزهای قانونی مربوط باید تکمیل و تأیید شوند." data-en="ONE ARZ is currently an informational prototype. Business identity, contact details, terms, privacy policy, security controls and all applicable authorizations must be verified before any financial service or transaction is offered.">وان ارز در این مرحله یک نمونه اولیه اطلاعاتی است. پیش از ارائه هرگونه خدمت مالی یا اجرای معامله، هویت کسب‌وکار، اطلاعات تماس، شرایط استفاده، سیاست حریم خصوصی، سازوکارهای امنیتی و مجوزهای قانونی مربوط باید تکمیل و تأیید شوند.</p></div></section>
+
+<section id="account">
+  <div class="heading">
+    <div><h2 data-fa="پنل شخصی شما" data-en="Your personal dashboard">پنل شخصی شما</h2>
+    <div class="muted" data-fa="پیش‌نمایش محیط کاربری و کیف پول" data-en="Preview of your account and wallet">پیش‌نمایش محیط کاربری و کیف پول</div></div>
+    <span class="badge" data-fa="حالت آزمایشی" data-en="Demo mode">حالت آزمایشی</span>
+  </div>
+  <div class="two">
+    <div class="card" id="loginCard">
+      <h3 data-fa="ورود به حساب آزمایشی" data-en="Demo account sign in">ورود به حساب آزمایشی</h3>
+      <p class="muted" data-fa="برای مشاهده ظاهر پنل، اطلاعات آزمایشی وارد کنید؛ رمز واقعی خود را وارد نکنید." data-en="Enter test details to preview the dashboard. Do not use a real password.">برای مشاهده ظاهر پنل، اطلاعات آزمایشی وارد کنید؛ رمز واقعی خود را وارد نکنید.</p>
+      <form id="demoLogin">
+        <label for="demoUser" data-fa="ایمیل یا نام کاربری آزمایشی" data-en="Demo email or username">ایمیل یا نام کاربری آزمایشی</label>
+        <input id="demoUser" autocomplete="off" placeholder="demo@example.com" required>
+        <label for="demoPass" data-fa="رمز عبور آزمایشی" data-en="Demo password">رمز عبور آزمایشی</label>
+        <input id="demoPass" type="password" autocomplete="new-password" placeholder="••••••••" required>
+        <button class="btn gold" type="submit" style="margin-top:16px;width:100%" data-fa="نمایش پنل آزمایشی" data-en="Preview dashboard">نمایش پنل آزمایشی</button>
+      </form>
+      <p class="muted" style="margin-top:14px" data-fa="این فرم به سرور متصل نیست و رمز عبور را ذخیره یا ارسال نمی‌کند." data-en="This form is not connected to a server and does not store or transmit passwords.">این فرم به سرور متصل نیست و رمز عبور را ذخیره یا ارسال نمی‌کند.</p>
+    </div>
+    <div class="card" id="walletCard">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+        <h3 style="margin:0" data-fa="نمای کلی کیف پول" data-en="Wallet overview">نمای کلی کیف پول</h3>
+        <span class="badge" data-fa="اطلاعات ساختگی" data-en="Sample data">اطلاعات ساختگی</span>
+      </div>
+      <div class="muted" style="margin-top:20px" data-fa="موجودی نمایشی" data-en="Illustrative balance">موجودی نمایشی</div>
+      <div class="big" style="font-size:34px">0.0000 <span style="font-size:16px;color:var(--gold)">BTC</span></div>
+      <div class="muted" data-fa="ارزش تقریبی: ۰ دلار" data-en="Estimated value: $0">ارزش تقریبی: ۰ دلار</div>
+      <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+      <div class="muted" data-fa="آدرس کیف پول نمونه" data-en="Sample wallet address">آدرس کیف پول نمونه</div>
+      <div dir="ltr" style="word-break:break-all;background:#091525;border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:8px;font-size:12px">DEMO-ONLY-NO-REAL-WALLET-ADDRESS</div>
+      <p class="muted" data-fa="این صفحه کیف پول واقعی نیست؛ امکان واریز، برداشت یا نگهداری رمزارز وجود ندارد." data-en="This is not a real wallet. Deposits, withdrawals or crypto custody are not available.">این صفحه کیف پول واقعی نیست؛ امکان واریز، برداشت یا نگهداری رمزارز وجود ندارد.</p>
+    </div>
+  </div>
+  <div class="card" id="accountWelcome" hidden style="margin-top:16px">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div><h3 data-fa="خوش آمدید به پنل آزمایشی وان ارز" data-en="Welcome to the ONE ARZ demo dashboard">خوش آمدید به پنل آزمایشی وان ارز</h3>
+      <p class="muted" id="welcomeUser"></p></div>
+      <button class="btn" id="demoLogout" data-fa="خروج از پنل" data-en="Sign out">خروج از پنل</button>
+    </div>
+    <div class="grid" style="margin-top:16px">
+      <div class="card"><div class="muted" data-fa="موجودی کل" data-en="Total balance">موجودی کل</div><div class="price">$0.00</div></div>
+      <div class="card"><div class="muted" data-fa="تراکنش‌ها" data-en="Transactions">تراکنش‌ها</div><div class="price">0</div></div>
+      <div class="card"><div class="muted" data-fa="وضعیت حساب" data-en="Account status">وضعیت حساب</div><div class="price" style="font-size:17px;color:var(--gold)" data-fa="آزمایشی" data-en="Demo">آزمایشی</div></div>
+      <div class="card"><div class="muted" data-fa="امنیت" data-en="Security">امنیت</div><div class="price" style="font-size:17px;color:var(--green)" data-fa="پیش‌نمایش" data-en="Preview">پیش‌نمایش</div></div>
+    </div>
+  </div>
+</section>
+\n<section id="about"><div class="card"><h2 data-fa="درباره وان ارز" data-en="About ONE ARZ">درباره وان ارز</h2><p class="muted" data-fa="وان ارز در این مرحله یک نمونه اولیه اطلاعاتی است. پیش از ارائه هرگونه خدمت مالی یا اجرای معامله، هویت کسب‌وکار، اطلاعات تماس، شرایط استفاده، سیاست حریم خصوصی، سازوکارهای امنیتی و مجوزهای قانونی مربوط باید تکمیل و تأیید شوند." data-en="ONE ARZ is currently an informational prototype. Business identity, contact details, terms, privacy policy, security controls and all applicable authorizations must be verified before any financial service or transaction is offered.">وان ارز در این مرحله یک نمونه اولیه اطلاعاتی است. پیش از ارائه هرگونه خدمت مالی یا اجرای معامله، هویت کسب‌وکار، اطلاعات تماس، شرایط استفاده، سیاست حریم خصوصی، سازوکارهای امنیتی و مجوزهای قانونی مربوط باید تکمیل و تأیید شوند.</p></div></section>
 </main><footer><div class="wrap foot"><span>© 2026 ONE ARZ</span><span data-fa="نسخه نمایشی؛ بدون ثبت سفارش، واریز یا برداشت" data-en="Demo only; no orders, deposits or withdrawals">نسخه نمایشی؛ بدون ثبت سفارش، واریز یا برداشت</span></div></footer>
 <script>
 const rates={'EUR-USD':1.08,'USD-EUR':1/1.08,'BTC-USD':67420,'USDT-USD':1};
 const amount=document.getElementById('amount'),pair=document.getElementById('pair'),result=document.getElementById('result');
 function calc(){const value=Math.max(0,Number(amount.value)||0)*rates[pair.value];result.textContent=value.toLocaleString('en-US',{maximumFractionDigits:4})+' '+pair.value.split('-')[1]}
 amount.addEventListener('input',calc);pair.addEventListener('change',calc);calc();
-let english=false;document.getElementById('lang').addEventListener('click',()=>{english=!english;document.documentElement.lang=english?'en':'fa';document.documentElement.dir=english?'ltr':'rtl';document.getElementById('lang').textContent=english?'فارسی':'English';document.querySelectorAll('[data-fa]').forEach(el=>el.innerHTML=english?el.dataset.en:el.dataset.fa)});
+
+const demoLogin=document.getElementById('demoLogin');
+const loginCard=document.getElementById('loginCard');
+const accountWelcome=document.getElementById('accountWelcome');
+const welcomeUser=document.getElementById('welcomeUser');
+function showDemoAccount(user){
+  loginCard.hidden=true;accountWelcome.hidden=false;
+  welcomeUser.textContent=(document.documentElement.lang==='en'?'Signed in as: ':'ورود آزمایشی با شناسه: ')+user;
+}
+demoLogin.addEventListener('submit',e=>{
+  e.preventDefault();
+  const user=document.getElementById('demoUser').value.trim();
+  const pass=document.getElementById('demoPass').value;
+  if(!user||!pass)return;
+  showDemoAccount(user);
+  document.getElementById('demoPass').value='';
+});
+document.getElementById('demoLogout').addEventListener('click',()=>{
+  accountWelcome.hidden=true;loginCard.hidden=false;demoLogin.reset();
+});
+\nlet english=false;document.getElementById('lang').addEventListener('click',()=>{english=!english;document.documentElement.lang=english?'en':'fa';document.documentElement.dir=english?'ltr':'rtl';document.getElementById('lang').textContent=english?'فارسی':'English';document.querySelectorAll('[data-fa]').forEach(el=>el.innerHTML=english?el.dataset.en:el.dataset.fa)});
 </script></body></html>
