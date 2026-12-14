@@ -21,6 +21,53 @@ label{display:block;color:var(--muted);font-size:13px;margin:14px 0 6px}input,se
 footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 @media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:46px}.grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.wrap{padding:0 15px}.nav{height:66px}.hero{padding-top:34px}.grid,.two,.features{grid-template-columns:1fr}.heading{align-items:start;flex-direction:column}}
+
+/* ONE ARZ premium visual refresh */
+:root{--bg:#07101d;--panel:#101d30;--panel2:#14243b;--line:#2a405d;--text:#f7f9fd;--muted:#a9b8cc;--gold:#edc36e;--green:#55d6a8}
+body{background:radial-gradient(ellipse at 78% -8%,#29496e88 0,transparent 38%),radial-gradient(ellipse at 4% 42%,#142b4780 0,transparent 34%),var(--bg);letter-spacing:.05px}
+.wrap{max-width:1180px}
+header{background:rgba(7,16,29,.88);border-bottom:1px solid #ffffff12}
+.nav{height:82px}
+.logo{width:46px;height:46px;border-radius:15px;box-shadow:0 7px 24px #d6a44733;font-size:24px}
+.brand{letter-spacing:.2px}
+nav{gap:28px;font-weight:600}
+nav a{transition:color .2s}
+.btn{border-radius:13px;padding:11px 18px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:#e7b85c88;box-shadow:0 8px 24px #0003}
+.gold{box-shadow:0 8px 24px #d6a44722}
+.hero{padding:92px 0 70px;gap:54px}
+.tag,.badge{letter-spacing:.15px}
+h1{font-weight:900;letter-spacing:-1.2px;margin:22px 0 16px}
+.lead{font-size:17px;line-height:2.1}
+.smallnote{display:flex;align-items:center;gap:8px}
+.smallnote:before{content:"";width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #e7b85c20}
+.panel,.card{border-radius:23px;background:linear-gradient(145deg,rgba(24,43,68,.96),rgba(13,25,42,.98));border-color:#ffffff18;box-shadow:0 22px 65px #0004;transition:transform .22s,border-color .22s,box-shadow .22s}
+.panel{padding:28px;position:relative;overflow:hidden}
+.panel:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #edc36e20;border-radius:50%;left:-105px;bottom:-145px;box-shadow:0 0 0 22px #edc36e08,0 0 0 45px #edc36e05;pointer-events:none}
+.paneltop{font-weight:700}
+.big{font-size:42px;letter-spacing:-1px}
+.chart{height:125px}
+.chart path{filter:drop-shadow(0 0 5px #edc36e66)}
+section{padding:42px 0 58px;scroll-margin-top:90px}
+.heading{margin-bottom:22px}
+h2{font-size:29px;font-weight:850;letter-spacing:-.4px}
+.grid{gap:16px}
+.coin{display:flex;align-items:center;gap:7px}
+.card{padding:23px}
+.grid .card:hover,.features .feature:hover{transform:translateY(-4px);border-color:#edc36e66;box-shadow:0 20px 45px #0004}
+.price{font-size:24px;margin-top:17px;letter-spacing:-.4px}
+.sub{font-weight:700}
+.two{gap:20px}
+input,select{min-height:50px;border-radius:12px;background:#091525}
+.result{border-top:1px solid #ffffff12;padding-top:16px;font-size:27px}
+.features{gap:16px}
+.feature{border:1px solid #ffffff10;border-radius:16px;padding:17px;background:#ffffff05;transition:.2s}
+.feature h3{font-size:16px}
+footer{margin-top:10px;background:#060d17;border-color:#ffffff12}
+.foot{align-items:center}
+@media(max-width:800px){.hero{padding:55px 0 40px;gap:28px}.panel{padding:23px}}
+@media(max-width:560px){.nav{height:70px}.brand{font-size:18px}.logo{width:41px;height:41px}.hero{padding-top:38px}h1{font-size:38px}.lead{font-size:15px}.big{font-size:34px}section{padding:30px 0 42px}h2{font-size:24px}.card{padding:19px}}
+
 </style>
 </head>
 <body>
